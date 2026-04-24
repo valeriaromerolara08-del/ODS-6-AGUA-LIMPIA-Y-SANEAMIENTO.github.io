@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODS 6 - Agua Limpia y Saneamiento | Equipo Oreo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #007BFF;
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        .marquesina {
+            white-space: nowrap;
+            overflow: hidden;
+            background-color: #caf0f8;
+            padding: 10px;
+        }
+        .marquesina p {
+            font-weight: bold;
+            color: #0077b6;
+        }
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 20px auto;
+        }
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #e2eef9;
+            padding-bottom: 10px;
+        }
+        .team-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .team-list li {
+            background: #e2eef9;
+            padding: 15px 20px;
+            border-radius: 6px;
+            flex: 1 1 calc(50% - 15px);
+            text-align: center;
+            font-weight: bold;
+        }
+        .social-links a {
+            display: inline-block;
+            margin-right: 15px;
+            text-decoration: none;
+            color: white;
+            background-color: #0056b3;
+            padding: 10px 20px;
+            border-radius: 4px;
+        }
+        .social-links a:hover {
+            background-color: #003d82;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ODS 6: Agua Limpia y Saneamiento</h1>
+        <p>Garantizar la disponibilidad de agua y su gestión sostenible y el saneamiento para todos.</p>
+    </header>
+
+    <!-- MARQUESINA -->
+    <div class="marquesina">
+        <p id="texto">💧 Bienvenido | ODS 6: Agua limpia y saneamiento 🌍 | ¡Cada gota cuenta!</p>
+    </div>
+
+    <div class="container">
+        <section>
+            <h2>Nuestra Misión</h2>
+            <p>El agua potable y los sistemas de saneamiento son fundamentales para prevenir enfermedades y mejorar la calidad de vida. Como equipo, buscamos generar conciencia sobre las consecuencias sociales y ambientales de la falta de agua potable, promoviendo el cuidado de este recurso y las buenas prácticas de higiene en nuestra comunidad.</p>
+        </section>
+
+        <section>
+            <h2>Equipo: Oreo</h2>
+            <ul class="team-list">
+                <li>Mayte Tzompa Ocampo</li>
+                <li>Valeria Romero Lara</li>
+                <li>Giancarlo Guasti Olvera</li>
+                <li>Sofia Tavera Sosa</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Únete a la Conversación</h2>
+            <p>Síguenos en nuestras redes sociales para interactuar con nuestros carruseles informativos y contenido dinámico sobre el cuidado del agua:</p>
+            <div class="social-links">
+                <a href="#" target="_blank">Instagram</a>
+                <a href="#" target="_blank">TikTok</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Proyecto ODS 6 - Equipo Oreo. Alojado en GitHub Pages.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        let texto = document.getElementById("texto");
+        let posicion = window.innerWidth;
+
+        function moverTexto() {
+            posicion--;
+            texto.style.transform = "translateX(" + posicion + "px)";
+            if (Math.abs(posicion) > texto.offsetWidth) {
+                posicion = window.innerWidth;
+            }
+        }
+
+        setInterval(moverTexto, 20);
+    </script>
+
+</body>
+</html>
